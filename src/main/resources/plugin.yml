@@ -1,0 +1,9 @@
+name: BlissMythics
+version: 1.0.0
+main: com.bliss.mythics.BlissMythicsPlugin
+api-version: '1.21'
+commands:
+  bliss:
+    description: Give Bliss gems and Prismatic Edge
+    usage: /bliss give <item>
+    permission: bliss.admin
